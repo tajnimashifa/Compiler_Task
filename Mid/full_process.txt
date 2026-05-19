@@ -1,0 +1,22 @@
+open codeblocks --> file --> new --> project --> console application 
+
+after create project you can find main.cpp in sources 
+
+now you need to create a .txt file explicitly without code blocks
+
+after that click on project name Compiler_tast --> right click --> add files --> select .txt file 
+
+now do whole program by yourself 
+
+
+
+
+if you can see an error on this line 
+
+else if(word.front() == '"' && word.back() == '"')
+
+so go on settings --> compiler --> Have g++ follow the C++11 ISO C++ language standard [-std=c++11] 
+
+
+
+    --------Tanvir-----Ahmed-------Badhon------
